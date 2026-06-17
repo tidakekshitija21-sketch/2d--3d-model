@@ -1,0 +1,46 @@
+{
+  "sessions": [
+    {
+      "timestamp": "2026-06-08T14:30:21.239142",
+      "type": "session",
+      "walls": 19,
+      "doors": 4,
+      "windows": 4,
+      "rooms": 6,
+      "stairs": 1,
+      "predicted_type": "custom-1bhk",
+      "confidence": 1,
+      "aspect_ratio": 1,
+      "density": 0
+    },
+    {
+      "timestamp": "2026-06-08T19:16:16.813895",
+      "type": "session",
+      "walls": 19,
+      "doors": 4,
+      "windows": 4,
+      "rooms": 6,
+      "stairs": 1,
+      "predicted_type": "custom-1bhk",
+      "confidence": 1,
+      "aspect_ratio": 1,
+      "density": 0
+    }
+  ],
+  "predictions": [
+    {
+      "timestamp": "2026-06-08T19:16:11.243711",
+      "type": "prediction",
+      "walls": 50,
+      "doors": 8,
+      "windows": 0,
+      "rooms": 12,
+      "stairs": 0,
+      "predicted_type": "1bhk",
+      "confidence": 0.8416051268577576,
+      "aspect_ratio": 1.2587064676616917,
+      "density": 1
+    }
+  ],
+  "total_uploads": 3
+}
